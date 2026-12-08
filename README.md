@@ -270,6 +270,6 @@ An Auto Scaling Group with two to four EC2 instances was created behind an Appli
 
 <div align="center">
 
-**Made by Shubham Akbari** | Intern ID: CIS258 | CodTech IT Solutions
+**Made by Mavani Dharm** | Intern ID: CIS259 | CodTech IT Solutions
 
 </div>
